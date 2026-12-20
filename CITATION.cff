@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Volatility Clustering Revisited: A Reproduction and Extension of Cont (2001)"
+type: software
+authors:
+  - family-names: Garg
+    given-names: Saksham
+    email: sakshamgarg87@gmail.com
+keywords:
+  - volatility clustering
+  - stylized facts
+  - GARCH
+  - volatility forecasting
+  - replication
+doi: 10.5281/zenodo.23143124
+repository-code: https://github.com/sakshamg251206/volatility-clustering
+url: https://doi.org/10.5281/zenodo.23143124
+references:
+  - type: article
+    authors:
+      - family-names: Cont
+        given-names: Rama
+    title: "Empirical properties of asset returns: stylized facts and statistical issues"
+    journal: "Quantitative Finance"
+    year: 2001
+    volume: 1
+    issue: 2
+    start: 223
+    end: 236
+    doi: 10.1080/713665670
